@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Para ti, mi amor 💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Playfair+Display:ital@0;1&family=Satisfy&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       PANTALLA DE INICIO (Splash Screen)
+  ═══════════════════════════════════════════ -->
+  <div id="splash-screen">
+    <div class="splash-bg-hearts" id="splash-hearts"></div>
+
+    <div class="splash-content">
+      <div class="splash-title">
+        <span class="splash-emoji">🌸</span>
+        <h1>Hay algo<br/>esperándote...</h1>
+        <p class="splash-subtitle">Creado solo para ti</p>
+      </div>
+
+      <button id="start-btn" aria-label="Abrir mensaje de amor">
+        <div class="envelope-wrap">
+          <div class="envelope-body">
+            <div class="envelope-flap"></div>
+            <div class="envelope-heart">💌</div>
+          </div>
+          <span class="btn-label">Toca aquí, mi amor</span>
+        </div>
+      </button>
+
+      <p class="splash-hint">✨ Activa el volumen para la experiencia completa ✨</p>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       CONTENIDO PRINCIPAL
+  ═══════════════════════════════════════════ -->
+  <div id="main-content" class="hidden">
+
+    <!-- Canvas de corazones flotantes -->
+    <canvas id="hearts-canvas"></canvas>
+
+    <!-- Contenedor de mensajes -->
+    <div class="messages-wrapper">
+      <div class="message-container" id="message-container">
+        <div class="message-deco top-deco">✦</div>
+        <p class="message-text" id="message-text"></p>
+        <div class="message-deco bottom-deco">✦</div>
+      </div>
+    </div>
+
+    <!-- Indicador de progreso de frases -->
+    <div class="progress-dots" id="progress-dots"></div>
+
+    <!-- Botón de música (mute/unmute) -->
+    <button class="music-btn" id="music-btn" aria-label="Silenciar música">
+      <span id="music-icon">🎵</span>
+    </button>
+
+    <!-- Firma final -->
+    <div class="signature" id="signature">
+      <span>Con todo mi amor, siempre 💕</span>
+    </div>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       AUDIO
+  ═══════════════════════════════════════════ -->
+  <audio id="bg-music" loop preload="auto">
+    <source src="1 music.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Contenedor para destellos táctiles -->
+  <div id="touch-sparks" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
